@@ -2,6 +2,8 @@
 
 Exploring [dog friendly restaurants parramatta](https://www.lilmisscollins.com.au/) is becoming a favourite weekend activity for many locals who enjoy good food and quality time with their pets. Among the standout menu items, arancini bites have gained popularity for their rich flavour and satisfying texture. These golden crumbed rice balls offer a comforting yet elevated café experience, making them a must try during your next outing.
 
+[![Arancini-Balls.png](https://i.postimg.cc/cLSStTbd/Arancini-Balls.png)](https://postimg.cc/vc3jp7yK)
+
 Across the growing number of cafés in the area, diners are discovering how well these savoury bites pair with relaxed outdoor settings and welcoming pet friendly environments. It is a dining trend that blends convenience, flavour, and lifestyle perfectly.
 
 ## Why Arancini Bites Are a Café Favourite
